@@ -2,7 +2,7 @@
 
 A preregistered test of 24-hour forecasts of vertical total electron content (VTEC), scored the same way every time.
 
-**Result in one line:** yesterday's value is hard to beat. A 27-day-median-times-recent-ratio blend improves on it by about 7% (95% interval 3 to 10%) on a period it was never tuned on, and by about 9% in a second preregistered test (see below); the broadcast Klobuchar model is about 2.5 times worse than yesterday's value.
+**Result in one line:** On the second evaluation (November 2025 to October 2026), the blend reduced RMSE by 9.4% against persistence (95% interval: 6.3 to 12.1%); its difference from the three-day mean was inconclusive.
 
 ![RMSE per model](figures/rmse.png)
 
