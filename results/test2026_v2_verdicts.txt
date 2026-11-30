@@ -1,0 +1,3 @@
+H1 mean3 beats persistence   confirmed      skill +0.076 (95% +0.051 to +0.100)
+H2 blend beats persistence   confirmed      skill +0.094 (95% +0.063 to +0.121)
+H3 mean3 beats the blend     not confirmed  skill -0.020 (95% -0.052 to +0.010)
