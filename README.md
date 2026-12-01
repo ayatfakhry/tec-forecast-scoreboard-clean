@@ -2,7 +2,7 @@
 
 A preregistered test of 24-hour forecasts of vertical total electron content (VTEC), scored the same way every time.
 
-**Result in one line:** On the second evaluation (November 2025 to October 2026), the blend reduced RMSE by 9.4% against persistence (95% interval: 6.3 to 12.1%); its difference from the three-day mean was inconclusive.
+**Result in one line:** On the second evaluation (November 2025 to October 2026), the blend reduced RMSE by 9.4% against persistence (95% interval: 6.3 to 12.1%); its difference from the three-day mean was inconclusive. On the first test period the broadcast Klobuchar model was about 2.5 times worse than persistence.
 
 ![RMSE per model](figures/rmse.png)
 
